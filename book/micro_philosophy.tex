@@ -2,7 +2,9 @@
 % Philosophy of physics around the book: what a state is, relative to what it is described, what a measurement costs,
 % and what time is. Of the works of Adlam and Kastner cited here, three papers of Adlam (retrocausality, collapse in relational
 % approaches, kinds of relationality) were read in the text through automated summaries, two of them not to the end; Kastner's
-% overview of the transactional interpretation only as excerpts; and the rest as abstracts.
+% overview of the transactional interpretation only as excerpts; and the rest as abstracts. Added later, and read in the
+% text: the taxonomy of Adlam, Hance, Hossenfelder and Palmer and the two papers of Zizzi (in full, from the arXiv PDFs), and
+% three further papers of Adlam (on the publisher's pages, through automated summaries that stopped before the end of each).
 \section{Philosophical connections: discernibility, relations, measurement and time}\label{mf:philosophy}
 A derivation of mechanics from assumptions about states is a philosophical project as much as a mathematical one: it
 has to say what a state is before it can say how one evolves. This section places the book among recent work in the
@@ -10,7 +12,11 @@ philosophy of physics by Emily Adlam and Ruth Kastner. It is a map and not an ar
 as abstracts only}. The exceptions are three papers of Adlam, read in the text through automated summaries: the one on
 retrocausality and the one on kinds of relationality, whose last pages the summaries did not
 reach~\cite{adlam-retrocausality,adlam-relationality}, and the one on collapse~\cite{adlam-collapse}; and Kastner's overview of the
-transactional interpretation, of which we saw excerpts~\cite{kastner-ti-overview}. A preprint of Palmer, added in Section~\ref{mf:rational}, was read the same way. Each other work is described by what its
+transactional interpretation, of which we saw excerpts~\cite{kastner-ti-overview}. A preprint of Palmer, added in Section~\ref{mf:rational}, was read the same way. Later additions were read in the
+text: the taxonomy of Adlam, Hance, Hossenfelder and Palmer~\cite{ahhp-taxonomy} and two papers of
+Zizzi~\cite{zizzi-holography,zizzi-consciousness} in full, and three further papers of
+Adlam~\cite{adlam-observing-relational,adlam-black-holes-friend,adlam-quiddities} through automated summaries that stopped
+before the end of each (Sections~\ref{mf:frames}, \ref{mf:independence} and~\ref{mf:copying}). Each other work is described by what its
 abstract says, and a connection drawn here is ours: we do not claim that either author would accept it, or that
 Carcassi's derivation supports their positions. Where a connection touches something the book computes, the equation
 is given. The computations added in this version are small: they are the elementary mathematics that a comparison rests
@@ -101,6 +107,59 @@ mutual information that vanishes only when the reference is sharp \checked{Eq.~\
 among the things described: this is the unstated part of the derivation in a model one can compute. The discontinuity
 when system and reference interact is not modelled here, and nothing quantum is.
 
+\subsection{Frames, clocks and what is predicted}\label{mf:frames}
+Three later papers of Adlam turn on relational observables: the quantities of a theory without a fixed background, which
+say how one thing stands when another takes a given value. One asks how such observables connect to experience and argues
+that an observer must be modelled as an agent located at a time, for which quantum reference frames as usually formulated
+are not enough~\cite{adlam-observing-relational}; one reads the formalisms of partial and complete observables and of
+quantum reference frames as a structural realism in which positions and other categorical features appear only relative
+to an internal view~\cite{adlam-quiddities}; and one uses black holes to ask what Wigner's friend
+teaches~\cite{adlam-black-holes-friend}. We read them through summaries that stopped short of the end of each. They have
+almost no equations, and the examples they lean on are small enough to compute.
+
+\paragraph{What is predicted.} A position and a clock reading can each be measured and neither is predicted; what a theory
+with a constraint predicts is the position when the clock reads $\tau$~\cite{rovelli-partial-observables}. For a free
+particle with time among its coordinates the constraint is $p_t+p^2/2m$, the invariant Hamiltonian of the derivation with
+$p_t=-E$ (Appendix~\ref{mc:relativity}). Position and time do not commute with it. The combination $q-(p/m)(t-\tau)$ does,
+is constant along every solution however the solution is parametrised, and with the momentum forms a canonical pair
+\checked{Eq.~\eqref{ceq:arl_complete_observable}}. The derivation's extended phase space, in which time is labelled like
+any other variable and adds no independent states (Appendix~\ref{mc:counting}), is thus the classical setting of the
+partial observables, and its count of states is a count of complete ones.
+
+\paragraph{A state that does not evolve.} The quantum version conditions on a clock~\cite{page-wootters}. Take a clock
+of four readings and a qubit whose evolution has period four. Their joint state is unchanged when the clock advances and
+the qubit evolves together; given the reading $t$ the qubit is in the evolved state; and without the clock the qubit is
+in the diagonal, stationary state \checked{Eq.~\eqref{ceq:arl_clock}}. Deterministic and reversible evolution is here a
+relation between the parts of one state. The derivation says such evolution cannot define time
+(Appendix~\ref{mc:quantum}); this is a model in which it does not have to, and Adlam's question, how an observer inside
+comes to experience a time, is exactly what the model leaves out.
+
+\paragraph{A superposition relative to a frame.} In the construction the papers describe, the state relative to a frame
+is the one in which the frame sits at the identity of the symmetry group~\cite{hamette-galley-frames}. For positions on a
+cycle of $n$ points a change of frame subtracts labels. It is a bijection of the $n^2$ labels and its own inverse, and
+it turns ``$B$ spread over all positions, $C$ sharp'' relative to $A$ into ``$A$ and $C$ perfectly correlated'' relative
+to $B$: the entropy of $C$ goes from zero to $\ln n$ \checked{Eq.~\eqref{ceq:arl_frame_change}}. The count of labels is
+conserved, as for any bijection (Eq.~\eqref{ceq:ccl_labels}); what is not invariant is which system the spread is
+attributed to. This is the quantum counterpart of the reference of finite spread above
+(Eq.~\eqref{ceq:akp_reference}), and for $n=2$ the map is the controlled NOT that copies a bit in
+Section~\ref{mf:copying}: changing the frame and copying a label are one permutation.
+
+\paragraph{Friends and black holes.} Adlam takes up the argument of Hausmann and Renner that the paradoxes of an old black
+hole have the structure of Wigner's-friend paradoxes~\cite{hausmann-renner-firewall}, and separates quantum mechanics
+being right for each observer's own predictions from its being right for joint predictions across observers. Four pieces
+of arithmetic sit under the discussion. The state of Frauchiger and Renner has three vanishing amplitudes, hence three
+certain inferences, and gives probability $1/12$ to the event their chain excludes; no four preset values do
+that~\cite{frauchiger-renner} \checked{Eq.~\eqref{ceq:arl_frauchiger_renner}}. An ``old'' black hole is one past the
+turning point of Page's curve; the mean entropy of half of a random two-qubit state is $1/3$ by direct integration, as his
+formula gives~\cite{page-entropy} \checked{Eq.~\eqref{ceq:arl_page}}. A qubit maximally entangled with one system has no
+correlation with another, which is why a description that entangles it with two is not a state
+\checked{Eq.~\eqref{ceq:arl_monogamy}}. And in the final-state proposal~\cite{horowitz-maldacena}, which she counts
+among the retrocausal options, a condition projecting matter and interior on a maximally entangled state hands the state
+to the outside unchanged, while any other final state gives a map that does not preserve inner products
+\checked{Eq.~\eqref{ceq:arl_final_state}}. Her conclusions, that the comparison favours inherent over effective
+relationality and points to retrocausal or teleological accounts, rest on assumptions about black holes that she states
+and that nothing here tests.
+
 \subsection{What a measurement costs: one bit}\label{mf:bit}
 Kastner argues that Maxwell's demon is defeated by the entropy cost of measurement and not of erasure: localising a
 molecule in a Szilard engine costs the quantity usually attributed to Landauer's principle~\cite{kastner-demon}. With
@@ -112,7 +171,9 @@ information entropy by $\ln 2$, which is the entropy law with a Jacobian of two;
 $k_B\ln 2$ \checked{Eq.~\eqref{ceq:gcr_one_bit}}. It is the entropy of one bit of the tiling register, the bound per
 cut edge of the gauged model \checked{Eq.~\eqref{ceq:ghr_boundary_bound}}, and, compared with the semiclassical count,
 $4\ln 2$ Planck areas per edge. The classical uncertainty relation of the derivation says what localising costs at
-fixed entropy: the spread in momentum must grow \checked{Eq.~\eqref{ceq:ccl_uncertainty}}. So the book can state the
+fixed entropy: the spread in momentum must grow \checked{Eq.~\eqref{ceq:ccl_uncertainty}}. The same number appears when a qubit with equal
+weights is measured and the outcome not kept: the state goes from pure to diagonal and its entropy from zero to $\ln2$
+\checked{Eq.~\eqref{ceq:cz_way_out}}. So the book can state the
 size of the cost in several languages and show they agree. When it is paid, at measurement or at erasure, is a
 question about irreversible processes, which a derivation built on reversible evolution leaves open by construction.
 
@@ -164,6 +225,36 @@ These are properties of two equations. That absorbers answer with confirmation w
 happen, are Kastner's claims and are not tested. Note also that the derivation's own remark, that deterministic and reversible
 evolution cannot supply an arrow, applies equally to the time-symmetric equations used here.
 
+\subsection{A taxonomy: statistical independence and time-reversibility}\label{mf:independence}
+The words used in this chapter, retrocausal, all-at-once, superdeterministic, deterministic, have been used with different
+meanings, and Adlam, Hance, Hossenfelder and Palmer propose a common terminology~\cite{ahhp-taxonomy}. Their paper, read in
+full, classifies models by how they are calculated and by which models are mathematically or empirically equivalent, and
+defines among other things continuity of action, time-reversibility, a future input requirement and statistical
+independence. It proves nothing about any model and says so. Two of its definitions meet the derivation directly.
+
+The first is time-reversibility: deterministic in both directions of time. On a finite set of states that is a bijection,
+the derivation's deterministic and reversible evolution (Appendix~\ref{mc:counting}). The paper remarks that in such a
+model a future input can be replaced by a past one, so that calculating from the end is a choice and not a requirement;
+for a bijection every intermediate state is the same from either end and every set keeps its number of labels, and for a
+map that merges two states neither holds \checked{Eq.~\eqref{ceq:atx_reversible}}. The end-condition problems above are of
+the first kind where they have solutions. The paper also warns that a reversible model need not equal its own time
+reverse, and the book has a case: the free particle seen from a moving frame, whose flow is a bijection preserving area
+and whose reverse under $p\to-p$ misses the inverse flow by $2wt$ \checked{Eq.~\eqref{ceq:atx_reversal}}
+(Appendix~\ref{mc:boosts}).
+
+The second is statistical independence: the distribution of the additional variables does not depend on the settings of
+the detectors. With outcomes that are local functions of those variables it bounds the CHSH combination by
+2~\cite{chsh} \checked{Eq.~\eqref{ceq:atx_local_bound}}, and the singlet state gives $2\sqrt2$
+\checked{Eq.~\eqref{ceq:atx_tsirelson}}. In the language of the derivation the additional variables label states, and the
+bound says that one set of labels with one distribution cannot carry the four correlations. A model that gives up
+independence and nothing else is easy to write: a pair of preset outcomes whose distribution depends on both settings. It
+reproduces the singlet correlations with uniform marginals, the settings carrying $0.31$ bit about the pair; and the same
+construction reaches 4 \checked{Eq.~\eqref{ceq:atx_dependent}}. So the clause of the paper's definition of
+superdeterminism that asks for the predictions of quantum mechanics is not implied by the others, and the table of
+probabilities does not say whether the dependence comes from a common past or a future input, which is where the paper
+puts the difference between superdeterministic and retrocausal. Whether any such model is the right one is not something
+a table can show.
+
 \subsection{Against the continuum: rational states}\label{mf:rational}
 The derivation of Carcassi obtains the continuum: densities, differentiable state variables and an invariant measure
 follow from assumptions on states (Appendix~\ref{mc:classical}). T.~Palmer argues the opposite, that the continuum of
@@ -186,7 +277,8 @@ uncertainty relation of a qubit \checked{Eq.~\eqref{ceq:rqs_inequality}}; that r
 
 Two remarks connect it to the rest of this chapter. Palmer locates the violation of Bell's inequality in a failure of
 measurement independence for the exact settings, and calls the result holism and not nonlocality; this sits beside the
-all-at-once road of Adlam, where the constraint is on the whole history, and we have checked neither argument. And the
+all-at-once road of Adlam, where the constraint is on the whole history, and we have checked neither argument; what giving
+up measurement independence alone can and cannot do is computed in Section~\ref{mf:independence}. And the
 edges of the Spectre run in all twelve directions at multiples of $30^\circ$: eight of these are Niven's angles and the
 other four have cosine $\pm\sqrt3/2$, the number that sets the Hat's edge ratio (Section~\ref{mm:connections}). That is a
 remark about the number twelve and is not in his paper.
@@ -202,6 +294,51 @@ $(4+\sqrt{15})^2$ that is the fourth power of the Spectre's length factor. That 
 the unit of $\mathbb Z[\sqrt{15}]$, and holds for every periodic one; the tiling does not dictate the cosmology or the
 reverse (Section~\ref{mm:connections}).
 
+\subsection{A register that grows, and what can be copied}\label{mf:copying}
+P.~A.~Zizzi models the inflationary universe as a register of qubits on de Sitter horizons: at the $n$-th Planck time the
+horizon has $(n+1)^2$ Planck areas and as many qubits, and time is the growth of the entropy~\cite{zizzi-holography}. In a
+second paper she reads the decoherence of this history, placed at $n=10^9$, as an objective reduction in Penrose's sense
+and a conscious event, and compares the number with the $10^9$ tubulins of the Hameroff--Penrose
+model~\cite{zizzi-consciousness,penrose-reduction}. We read both in full. The claims about consciousness are not
+statements a computation can reach, and we say nothing for or against them. The arithmetic can be checked, and the model
+is a counting model, which is why it belongs in this book.
+
+The numbers hold with four remarks \checked{Eqs.~\eqref{ceq:zq_register}--\eqref{ceq:zq_lambda}}. The energy of the
+level $n=10^9$ is $1.2\times10^{10}$~GeV by the papers' own formula, not the $10^{11}$~GeV printed, while the temperature
+printed beside it, $10^{23}$~K, is right \checked{Eq.~\eqref{ceq:zq_threshold}}. The entropy of $N$ qubits, $N\ln2$, and
+the horizon entropy $N/4$, called mostly equivalent, differ by $4\ln2$, the number of Planck areas per bit met in
+Section~\ref{mf:bit} \checked{Eq.~\eqref{ceq:zq_entropies}}. The uncertainty relation between two levels holds from the
+level of zero energy and between no two levels, since that would need a ratio equal to the square of the golden ratio
+\checked{Eq.~\eqref{ceq:zq_spectrum}}. And the quantised cosmological constant, evaluated at the Hubble time, is $H^2/c^2$:
+its agreement with observation is the statement that the dark-energy fraction is of order one today
+\checked{Eq.~\eqref{ceq:zq_lambda}}. The coincidence of $10^9$ with the tubulin count is between a step index, whose
+register has $10^{18}$ qubits, and a count; the two threshold energies differ by $5\times10^{33}$.
+
+Read with the derivation, a register of $N$ qubits is $N$ independent variables of two labels each, with $2^N$ joint
+labels, and its entropy is the logarithm of that count \checked{Eq.~\eqref{ceq:cz_counting}}. A step between horizons
+multiplies the count. It is therefore not a bijection, and the operator that adds a qubit is an isometry and not a unitary
+\checked{Eq.~\eqref{ceq:cz_isometry}}: in the derivation's terms the growth of the register is not the deterministic and
+reversible evolution of one system, which agrees with the derivation's remark that such evolution cannot define time and
+with Zizzi's choice to take time from the growth of entropy. The entropy step is the entropy law with the Jacobian read as
+the growth of the count; a single marker on the horizon would gain only the logarithm of the area factor, as a
+distribution over a tile does under inflation \checked{Eq.~\eqref{ceq:cz_entropy_law}}.
+
+\paragraph{No cloning, and the way out.} Zizzi argues that the register cannot reproduce itself, by the no-cloning
+theorem, and that there is a way out: when it collapses to classical bits, these can be copied. The elementary content
+divides in three. A bijection copies labels: adding a source to a blank writes the source on the blank. It does not copy a
+distribution over labels, because it conserves the entropy and two independent copies would have twice as much; what it
+makes are perfectly correlated copies~\cite{daffertshofer-classical-cloning} \checked{Eq.~\eqref{ceq:cz_classical_copy}}.
+The same permutation of basis labels is a unitary that copies basis states and sends a superposition to an entangled
+state, and a map that preserves inner products can copy two states only if they are orthogonal or
+equal~\cite{wootters-zurek-cloning} \checked{Eq.~\eqref{ceq:cz_no_cloning}}. Since preserving the inner product is what the
+derivation obtains for deterministic and reversible evolution of irreducible material (Appendix~\ref{mc:quantum}), no
+cloning is a consequence of its assumptions, and Zizzi's first step stands. After a measurement in the basis the state is
+diagonal, a distribution over labels, and the copying map gives two systems each in that
+state~\cite{barnum-broadcasting} \checked{Eq.~\eqref{ceq:cz_way_out}}. But the measurement is many to one and so lies
+outside reversible evolution, as the derivation leaves it; the copies are correlated records and not independent
+registers; and the phases, which made the register quantum, are in neither. Whether a copied record has ``the same
+organization'' as what was measured is where the arithmetic stops and her argument begins.
+
 \subsection{Interference needs every component}\label{mf:interference}
 Kastner's analysis of a nested-interferometer experiment argues that an account using only one component of the
 wave function cannot match the data~\cite{kastner-photons}. The book has nothing to say about that experiment or
@@ -212,7 +349,8 @@ in the model of fragment labels that term is a correlation coefficient
 
 \subsection{What this section does and does not do}\label{mf:limits}
 It places computed statements beside philosophical positions that have the same form. It does not test the positions,
-and the computed statements would be the same if the positions were false. The works were read as abstracts; a
+and the computed statements would be the same if the positions were false. Most of the works were read as abstracts, some in the text and few
+to the end, as said at each place; a
 reader who wants the arguments should go to them. The value we see is in the other direction: a philosophical claim
 about discernibility, relational description or time is easier to assess when there is a small model in which the
 corresponding property can be counted, and the tilings, with Carcassi's derivation to say what counting means, are
