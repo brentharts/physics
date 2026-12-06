@@ -364,6 +364,145 @@ REFERENCES.update({
         status="arXiv preprint; abstract read."),
 })
 
+# P. A. Zizzi's quantum register on de Sitter horizons (models/zizzi_qubits.py) and the works the no-cloning
+# statements of models/carcassi_zizzi.py rest on. The two Zizzi papers were read in full (arXiv PDFs); the others are
+# standard results cited from their bibliographic records.
+REFERENCES.update({
+    "zizzi-holography": dict(
+        tag="ZH", entry=ENTRY, authors="P. A. Zizzi",
+        title="Holography, Quantum Geometry, and Quantum Information Theory",
+        year=1999, url="https://arxiv.org/abs/gr-qc/9907063", doi="10.3390/e2010039",
+        note="arXiv:gr-qc/9907063v3; Entropy 2 (1), 39-69 (2000). An N-qubit state is a surface punctured in N points by "
+             "spin-1/2 edges; the n-th de Sitter horizon, at time (n+1) Planck times, carries (n+1)^2 qubits; decoherence "
+             "of the superposed history is placed at n about 10^9. The paper says its results do not establish that "
+             "causality is recovered at the Planck scale.",
+        status="Published; the PDF was read. Its arithmetic is checked in models/zizzi_qubits.py, its physics is not."),
+    "zizzi-consciousness": dict(
+        tag="ZC", entry=ENTRY, authors="P. A. Zizzi",
+        title="Emergent Consciousness: From the Early Universe to Our Mind",
+        year=2000, url="https://arxiv.org/abs/gr-qc/0007006",
+        note="arXiv:gr-qc/0007006v1. Reads the end of inflation as an objective reduction in Penrose's sense, at the step "
+             "n = 10^9 of the register of [ZH], and compares the number with the 10^9 tubulins of the Hameroff-Penrose "
+             "model; argues that a quantum register cannot reproduce itself (no cloning) and that the classical automaton "
+             "left by its collapse can.",
+        status="arXiv preprint; the PDF was read. Only its arithmetic and the elementary statements about copying are "
+               "checked; the claims about consciousness are not statements the graph can hold."),
+    "wootters-zurek-cloning": dict(
+        tag="WZ", entry=ENTRY, authors="W. K. Wootters and W. H. Zurek",
+        title="A single quantum cannot be cloned",
+        year=1982, url="https://doi.org/10.1038/299802a0", doi="10.1038/299802a0",
+        note="Nature 299, 802-803 (1982). No linear map copies every state of a system; a map that copies two "
+             "orthogonal states sends their superpositions to entangled states.",
+        status="Published; cited from the bibliographic record, the two-level case is recomputed in models/carcassi_zizzi.py."),
+    "daffertshofer-classical-cloning": dict(
+        tag="DPP", entry=ENTRY, authors="A. Daffertshofer, A. R. Plastino and A. Plastino",
+        title="Classical No-Cloning Theorem",
+        year=2002, url="https://doi.org/10.1103/PhysRevLett.88.210601", doi="10.1103/PhysRevLett.88.210601",
+        note="Physical Review Letters 88, 210601 (2002). Liouville evolution cannot copy an arbitrary probability "
+             "distribution over phase space, although it can copy a point.",
+        status="Published; cited from the bibliographic record, a finite case is computed in models/carcassi_zizzi.py."),
+    "barnum-broadcasting": dict(
+        tag="BCF", entry=ENTRY, authors="H. Barnum, C. M. Caves, C. A. Fuchs, R. Jozsa and B. Schumacher",
+        title="Noncommuting Mixed States Cannot Be Broadcast",
+        year=1996, url="https://doi.org/10.1103/PhysRevLett.76.2818", doi="10.1103/PhysRevLett.76.2818",
+        note="Physical Review Letters 76, 2818 (1996). A set of states can be broadcast, each copy having the original as "
+             "its marginal, exactly when the states commute.",
+        status="Published; cited from the bibliographic record, the diagonal case is computed in models/carcassi_zizzi.py."),
+    "penrose-reduction": dict(
+        tag="Pen", entry=ENTRY, authors="R. Penrose",
+        title="On gravity's role in quantum state reduction",
+        year=1996, url="https://doi.org/10.1007/BF02105068", doi="10.1007/BF02105068",
+        note="General Relativity and Gravitation 28, 581-600 (1996). A superposition of two mass distributions is taken to "
+             "decay in a time hbar / E_G, with E_G the gravitational self-energy of their difference.",
+        status="Published; cited from the bibliographic record. Only the relation T = hbar / E is used."),
+})
+
+# the taxonomy of Adlam, Hance, Hossenfelder and Palmer and three papers of Adlam on relational observables and on
+# Wigner's friend (models/adlam_taxonomy.py, models/adlam_relational.py), with the standard results those models
+# compute. [AHHP] was read in full from the arXiv PDF; the three Adlam papers were read from the publisher's pages
+# through automated summaries that did not reach the end of each text.
+REFERENCES.update({
+    "ahhp-taxonomy": dict(
+        tag="AHHP", entry=ENTRY, authors="E. Adlam, J. R. Hance, S. Hossenfelder and T. N. Palmer",
+        title="Taxonomy for Physics Beyond Quantum Mechanics",
+        year=2024, url="https://arxiv.org/abs/2309.12293", doi="10.1098/rspa.2023.0779",
+        note="Proceedings of the Royal Society A 480, 20230779 (2024); arXiv:2309.12293v2. Terminology for models that "
+             "modify or complete quantum mechanics: calculational, mathematical, physical and empirical models, continuity "
+             "of action, temporal determinism and time-reversibility, future input dependence and requirement, statistical "
+             "independence, superdeterminism and the kinds of retrocausality. It has one displayed equation and proves "
+             "nothing about any model, as it says.",
+        status="Published; the arXiv PDF was read in full. The models compute examples of its definitions."),
+    "adlam-observing-relational": dict(
+        tag="Ad5", entry=ENTRY, authors="E. Adlam", title="How Do We Observe Relational Observables?",
+        year=2025, url="https://doi.org/10.1007/s10838-024-09703-7", doi="10.1007/s10838-024-09703-7",
+        note="Journal for General Philosophy of Science 57 (2), 285-309 (online 2025). Asks how relational observables of "
+             "diffeomorphism-invariant theories connect to experience; argues for an agential schematisation of the observer "
+             "and that quantum reference frames as usually formulated do not suffice for it. No equations.",
+        status="Published; read on the publisher's page up to the start of its section 6."),
+    "adlam-black-holes-friend": dict(
+        tag="Ad6", entry=ENTRY, authors="E. Adlam", title="What do black holes teach us about Wigner's Friend?",
+        year=2026, url="https://doi.org/10.1007/s13194-026-00744-x", doi="10.1007/s13194-026-00744-x",
+        note="European Journal for Philosophy of Science 16, 38 (2026). Takes the analogy of Hausmann and Renner between "
+             "black-hole and Wigner's-friend paradoxes and asks what it implies: first-person and third-person "
+             "universality, effective and inherent relationality, the final-state proposal as a retrocausal option. Its "
+             "conclusions rest on unitarity, a global horizon and effective field theory outside the stretched horizon.",
+        status="Published; read on the publisher's page through automated summaries, with a gap in section 4."),
+    "adlam-quiddities": dict(
+        tag="Ad7", entry=ENTRY, authors="E. Adlam", title="Relational observables, quiddities, and structural realism",
+        year=2025, url="https://doi.org/10.1007/s11229-025-05190-5", doi="10.1007/s11229-025-05190-5",
+        note="Synthese 206, 104 (2025). Reads the partial and complete observables formalism and quantum reference frames "
+             "as modal ontic structural realism; non-modal features appear relative to an internal view. Calls both "
+             "formalisms research programmes with open problems.",
+        status="Published; read on the publisher's page up to its section 5."),
+    "hausmann-renner-firewall": dict(
+        tag="HaR", entry=ENTRY, authors="L. Hausmann and R. Renner", title="The firewall paradox is Wigner's friend paradox",
+        year=2025, url="https://arxiv.org/abs/2504.03835",
+        note="arXiv:2504.03835. The paper analysed in [Ad6].", status="arXiv preprint; not read, cited as in [Ad6]."),
+    "frauchiger-renner": dict(
+        tag="FR", entry=ENTRY, authors="D. Frauchiger and R. Renner", title="Quantum theory cannot consistently describe the use of itself",
+        year=2018, url="https://doi.org/10.1038/s41467-018-05739-8", doi="10.1038/s41467-018-05739-8",
+        note="Nature Communications 9, 3711 (2018). Four agents, a state with three vanishing amplitudes, and an outcome of "
+             "probability 1/12 that a chain of certain inferences excludes.",
+        status="Published; cited from the bibliographic record, its state is recomputed in models/adlam_relational.py."),
+    "page-entropy": dict(
+        tag="Pag", entry=ENTRY, authors="D. N. Page", title="Average entropy of a subsystem",
+        year=1993, url="https://doi.org/10.1103/PhysRevLett.71.1291", doi="10.1103/PhysRevLett.71.1291",
+        note="Physical Review Letters 71, 1291 (1993). The mean entropy of a subsystem of dimension m <= n of a random pure "
+             "state: the sum of 1/k from n+1 to mn, minus (m-1)/(2n).",
+        status="Published; cited from the bibliographic record, the smallest case is integrated in models/adlam_relational.py."),
+    "horowitz-maldacena": dict(
+        tag="HM", entry=ENTRY, authors="G. T. Horowitz and J. Maldacena", title="The black hole final state",
+        year=2004, url="https://doi.org/10.1088/1126-6708/2004/02/008", doi="10.1088/1126-6708/2004/02/008",
+        note="Journal of High Energy Physics 2004 (02), 008. A boundary condition at the singularity that projects infalling "
+             "matter and interior radiation on a maximally entangled state, so that the state leaves in the outside radiation.",
+        status="Published; cited as in [Ad6], the two-level case is computed in models/adlam_relational.py."),
+    "hamette-galley-frames": dict(
+        tag="dHG", entry=ENTRY, authors="A.-C. de la Hamette and T. D. Galley", title="Quantum reference frames for general symmetry groups",
+        year=2020, url="https://doi.org/10.22331/q-2020-11-30-367", doi="10.22331/q-2020-11-30-367",
+        note="Quantum 4, 367 (2020). The state relative to a frame is the one for which the frame sits at the identity of "
+             "the group; changes of frame are unitary.",
+        status="Published; cited from the bibliographic record, the cyclic groups of order 2 and 3 are computed in models/adlam_relational.py."),
+    "page-wootters": dict(
+        tag="PW", entry=ENTRY, authors="D. N. Page and W. K. Wootters", title="Evolution without evolution: Dynamics described by stationary observables",
+        year=1983, url="https://doi.org/10.1103/PhysRevD.27.2885", doi="10.1103/PhysRevD.27.2885",
+        note="Physical Review D 27, 2885 (1983). A stationary state of clock and system whose conditional states, given the "
+             "clock reading, follow the Schrodinger equation.",
+        status="Published; cited from the bibliographic record, a four-tick clock is computed in models/adlam_relational.py."),
+    "rovelli-partial-observables": dict(
+        tag="RoP", entry=ENTRY, authors="C. Rovelli", title="Partial observables",
+        year=2002, url="https://doi.org/10.1103/PhysRevD.65.124013", doi="10.1103/PhysRevD.65.124013",
+        note="Physical Review D 65, 124013 (2002). A partial observable can be measured and not predicted; a complete "
+             "observable, the value of one when another takes a given value, commutes with the constraints.",
+        status="Published; cited from the bibliographic record."),
+    "chsh": dict(
+        tag="CHSH", entry=ENTRY, authors="J. F. Clauser, M. A. Horne, A. Shimony and R. A. Holt",
+        title="Proposed experiment to test local hidden-variable theories",
+        year=1969, url="https://doi.org/10.1103/PhysRevLett.23.880", doi="10.1103/PhysRevLett.23.880",
+        note="Physical Review Letters 23, 880 (1969). The combination of four correlations bounded by 2 for local models "
+             "with settings independent of the hidden variables.",
+        status="Published; cited from the bibliographic record."),
+})
+
 REPOSITORY = {
     "authors": "Gabriele Carcassi and co-authors, collected by brentharts", "tag": "physics",
     "title": "physics: the papers and notes of Gabriele Carcassi",

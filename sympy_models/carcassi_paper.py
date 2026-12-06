@@ -288,6 +288,62 @@ def carcassi_sections(by_key, registry) -> tuple[str, set[str]]:
               "Not checked: the paper's corollary on spherical triangles, its argument about Bell's inequality, the step to position "
               "and momentum, the value of $L$, and any physical claim. The paper was read through an automated summary."),
 
+        group("Statistical independence and time-reversibility", "sec:carcassi-taxonomy",
+              "Adlam, Hance, Hossenfelder and Palmer propose terminology for models that modify or complete quantum "
+              "mechanics~\\cite{ahhp-taxonomy}. The paper proves nothing about any model and has one displayed equation, so these "
+              "statements are worked cases of its definitions. Statistical independence, the distribution of the additional "
+              "variables not depending on the settings, bounds the CHSH combination by 2 when outcomes are local functions of "
+              "those variables~\\cite{chsh}, and the singlet state gives $2\\sqrt2$. A model that gives up statistical "
+              "independence and nothing else reproduces the singlet correlations without signalling; the same construction "
+              "reaches 4, so the clause of the paper's definition of superdeterminism that asks for empirical equivalence with "
+              "quantum mechanics is independent of the others. A model that is time-reversible in the paper's sense is, on a "
+              "finite set of states, a bijection, which is the deterministic and reversible evolution of the derivation: a "
+              "future input can then be traded for a past one. The flow of the Galilean-shifted Hamiltonian of "
+              "Section~\\ref{sec:carcassi-boosts} is reversible and is not its own time reverse.",
+              ["atx_local_bound", "atx_tsirelson", "atx_dependent", "atx_reversible", "atx_reversal"],
+              "Not checked: which interpretations fall in which class, the definitions of continuity of action and local "
+              "causality, which need beables in regions of space-time, and whether the dependent model is superdeterministic or "
+              "retrocausal, a difference the paper places in how a model is calculated."),
+
+        group("Relational observables, frames, friends and black holes", "sec:carcassi-relational",
+              "Three papers of E.~Adlam concern relational observables and what black holes say about Wigner's "
+              "friend~\\cite{adlam-observing-relational,adlam-black-holes-friend,adlam-quiddities}. They are philosophical and nearly "
+              "without equations; the statements are the elementary mathematics under their examples. For a parametrised particle "
+              "the position when the clock reads $\\tau$ commutes with the constraint, which is the invariant Hamiltonian of "
+              "Section~\\ref{sec:carcassi-relativistic}, while position and time do not~\\cite{rovelli-partial-observables}. A "
+              "stationary state of a clock and a system has conditional states that evolve~\\cite{page-wootters}. A change of quantum "
+              "reference frame is a permutation of labels that turns a superposition into entanglement~\\cite{hamette-galley-frames}. "
+              "The state of Frauchiger and Renner has three vanishing amplitudes and gives probability $1/12$ to the event that a "
+              "chain of certain inferences excludes~\\cite{frauchiger-renner}. Page's mean entropy is $1/3$ for two "
+              "qubits~\\cite{page-entropy}; a qubit maximally entangled with one system is uncorrelated with any other; and the "
+              "final-state condition hands a state to the outside unchanged only if the final state is maximally "
+              "entangled~\\cite{horowitz-maldacena}.",
+              ["arl_complete_observable", "arl_clock", "arl_frame_change", "arl_frauchiger_renner", "arl_page", "arl_monogamy",
+               "arl_final_state"],
+              "Not checked: the papers' arguments about observers, agency, structural realism and which kind of relationality the "
+              "paradoxes favour; the analogy between black holes and Wigner's friend; and unitary evaporation, which the second "
+              "paper takes as granted. The papers were read through automated summaries that stopped before the end of each."),
+
+        group("A register on the horizon, and what can be copied", "sec:carcassi-zizzi",
+              "P.~A.~Zizzi models the inflationary universe as a register of qubits on de Sitter horizons, $(n+1)^2$ of them at "
+              "the $n$-th Planck time~\\cite{zizzi-holography}, and reads the decoherence of its history, at $n=10^9$, as an "
+              "objective reduction in the sense of Penrose~\\cite{zizzi-consciousness,penrose-reduction}. The arithmetic of both "
+              "papers is checked, with four remarks. The energy $E^*/10^9$ is $1.2\\times10^{10}$~GeV and not the $10^{11}$~GeV "
+              "printed, while the $10^{23}$~K printed beside it is right. The entropies $N\\ln2$ and $N/4$ differ by $4\\ln2$. The "
+              "relation between level differences holds from the level of zero energy and between no two levels. And the "
+              "quantised cosmological constant at the Hubble time is $H^2/c^2$. The register is then read with the counting of "
+              "labels: $N$ qubits are $N$ independent two-label variables, a step between horizons multiplies the count and is an "
+              "isometry, not a bijection. The second paper argues that a quantum register cannot reproduce itself and that its "
+              "collapsed record can. The elementary content is checked in the smallest cases: a bijection copies labels and not "
+              "distributions~\\cite{daffertshofer-classical-cloning}, the same map on a superposition gives an entangled "
+              "state~\\cite{wootters-zurek-cloning}, and after a measurement the diagonal state can be copied, as perfectly "
+              "correlated records~\\cite{barnum-broadcasting}.",
+              ["zq_register", "zq_steps", "zq_entropies", "zq_spectrum", "zq_decoherence", "zq_threshold", "zq_lambda",
+               "cz_counting", "cz_entropy_law", "cz_isometry", "cz_planck", "cz_classical_copy", "cz_no_cloning", "cz_way_out"],
+              "Not checked: that horizons carry qubits, that the history decoheres, that decoherence is an objective reduction "
+              "or a conscious event, the comparison with the brain beyond its two numbers, and autopoiesis and organisational "
+              "invariance, which are not statements the graph can hold."),
+
         group("Joins in the graph", "sec:carcassi-joins",
               "Eleven equations of the book are in the graph with readings; nine are substituted here and two, the "
               "interference of amounts and the energy-momentum relation, in the two subsections above. One letter is changed: the speed of a "

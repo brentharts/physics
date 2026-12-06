@@ -523,7 +523,8 @@ BOOK_LINKS_FULL = {"sec:kb": "me:graph", "app:registered": "me:equations", "sec:
 BOOK_LINKS_CONTEXT = {
     "sec:carcassi-counting": "mf:discernibility", "sec:carcassi-inner": "mf:labels", "sec:carcassi-quantum": "mf:relational",
     "sec:carcassi-info": "mf:bit", "sec:related": "mf:bit", "sec:carcassi-relativistic": "mf:time", "app:hr": "mf:philosophy",
-    "sec:kb": "mf:relational",
+    "sec:kb": "mf:relational", "sec:carcassi-taxonomy": "mf:independence", "sec:carcassi-relational": "mf:frames",
+    "sec:carcassi-zizzi": "mf:copying",
 }
 
 
@@ -547,8 +548,8 @@ def book_links(tex: str) -> str:
                   lambda m: " \\inbook{\\textit{Entry: Eq.~\\eqref{eq:" + m.group(1) + "}.}}" + m.group(0), tex)
 
 
-CARCASSI_MODELS = ("adlam_kastner", "carcassi", "carcassi_bridges", "carcassi_field", "classical_counting", "classical_multi_dof", "classical_relativistic", "classical_transport",
-                   "complex_inner_product", "irreducible_evolution", "irreducible_momentum", "rational_states")
+CARCASSI_MODELS = ("adlam_kastner", "adlam_relational", "adlam_taxonomy", "carcassi", "carcassi_bridges", "carcassi_field", "carcassi_zizzi", "classical_counting", "classical_multi_dof", "classical_relativistic", "classical_transport",
+                   "complex_inner_product", "irreducible_evolution", "irreducible_momentum", "rational_states", "zizzi_qubits")
 
 
 def numbers(eqs, explored) -> dict:
