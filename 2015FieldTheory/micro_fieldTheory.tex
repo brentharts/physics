@@ -1,0 +1,30 @@
+% Background appendix of the combined book (book/micro_book.tex). Label prefix: mc:
+% A summary of 2015FieldTheory/fieldTheory.tex (Carcassi); not the author's text.
+\section{Notes on field theory, in brief}\label{mc:field}
+\emph{Background for Section~\ref{sec:carcassi-field}. A summary of working notes by Carcassi~\cite{carcassi-field}.}
+
+The notes look for the classical state space behind a spin-$\tfrac12$ and for a covariant form of Hamilton's
+equations for fields. The classical spin has the sphere as its phase space, with the area form
+$d\theta\wedge ds_z$: the count of states is again an area, now on a compact surface, and the components of the unit
+vector close under the Poisson bracket as the rotation algebra \checked{Eq.~\eqref{ceq:gcf_spin_brackets}}. For
+fields, the evolution is along a parameter $s$ whose level sets are the surfaces of equal time, and the Hamiltonian
+density is the contraction of the energy-momentum tensor with the direction of evolution
+\checked{Eqs.~\eqref{ceq:gcf_energy_momentum}, \eqref{ceq:gcf_gradient_of_s}}. A spin in a field precesses about it
+\checked{Eq.~\eqref{ceq:gcf_spin_precession}}.
+
+For the Dirac equation the notes take the operator $c(\gamma^\alpha p_\alpha+mc)$ as the invariant Hamiltonian; with the
+matrices that satisfy $\{\gamma^\alpha,\gamma^\beta\}=-2\eta^{\alpha\beta}$ it factors the free one, and its kernel
+holds two states at each sign of the energy on the mass shell
+\checked{Eqs.~\eqref{ceq:gcf_dirac_factor}, \eqref{ceq:gcf_dirac_states}}. The velocity and spin of the notes are built
+from two null vectors, one for each chirality \checked{Eq.~\eqref{ceq:gcf_dirac_spin}}. For a scalar field the
+textbook, covariant and Lagrangian equations agree \checked{Eq.~\eqref{ceq:gcf_field_equations}}, and the form of a
+lattice field is preserved by a quadratic Hamiltonian with a symmetric coupling
+\checked{Eq.~\eqref{ceq:gcf_field_symplectic}}. The link to the covariant equations needs one correction: the
+divergence of the evolution direction vanishes for a foliation by parallel hyperplanes and is $1/s$ for the
+hyperbolae of constant proper time, so there the equation along $s$ has a friction term
+\checked{Eq.~\eqref{ceq:gcf_foliation_divergence}}, drawn in Figure~\ref{fig:carcassi-field}; the mass shell and the
+velocity of the Dirac note are in Figure~\ref{fig:carcassi-dirac}.
+
+The sphere is the link to the tilings. A spin-$\tfrac12$ is the smallest state space with an area form and a rotation
+symmetry, and the register of Appendix~\ref{mm:spins} is built by putting one at each cone point and keeping the
+rotation-invariant states.

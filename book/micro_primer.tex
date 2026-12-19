@@ -1,0 +1,69 @@
+% Section 2 of the combined book (book/micro_book.tex). Label prefix: mp:
+\section{A primer: counting, area and tiles}\label{mp:primer}
+This section is for a reader who knows some mechanics and has not met either Carcassi's derivation or the aperiodic
+monotiles. It states four ideas in order, each with the place where the book makes it precise. Everything after it
+can be read in any order. Section~\ref{mf:philosophy} asks what the same ideas mean; this one says what they are.
+
+\paragraph{1. A state is what can be told apart, and evolution is a bijection.} Carcassi's derivation starts from
+labels: a label is a set of states, and a state variable is a collection of labels that do not overlap and cover
+everything~\cite{carcassi-derivation}. If the evolution is deterministic and reversible, each present state goes to
+exactly one future state and comes from exactly one. A bijection cannot create or destroy labels, so the number of
+labels is conserved. Appendix~\ref{mc:counting} gives the argument; the smallest example, twelve states with a
+three-valued and a four-valued variable, is checked in Eq.~\eqref{ceq:ccl_labels}.
+
+\paragraph{2. For a continuous variable the count is an area.} A real variable has infinitely many values, so one
+counts cells: a position within a width, paired with a wave number that changes inversely when the unit of position
+changes. The number of cells in a region of the plane $(q,p)$ is its area, and conserving the count means conserving
+$dq\wedge dp$. That one requirement is Hamilton's equations, Eq.~\eqref{ceq:ccl_area_hamilton}. With time as one more
+variable the conserved form is $dq\wedge dp-dt\wedge dE$, and the same sign reappears as the signature of space-time
+(Appendix~\ref{mc:relativity}).
+
+\paragraph{3. Information is the logarithm of a count, and it changes by the logarithm of the Jacobian.} The
+entropy of a distribution over a continuous variable depends on the coordinates: under a change of variables with
+Jacobian $J$ it shifts by $\ln J$, Eq.~\eqref{ceq:gci_entropy_law}. A canonical transformation has $J=1$ and conserves
+it; this is Carcassi and Aidala's reading of Hamiltonian mechanics as conservation of
+information~\cite{carcassi-information} (Appendix~\ref{mc:information}). The quantum state space is built the same
+way, from the transformations that relabel what a state cannot specify (Appendix~\ref{mc:quantum}).
+
+\paragraph{4. A tiling is a state space that can be counted exactly.} The hat and the Spectre are single tiles that
+cover the plane only without a period~\cite{smith-hat,smith-spectre}. Each tiling is built by a substitution that
+replaces tiles by groups of tiles and enlarges the picture by a fixed area factor: $\varphi^4$ for the hat,
+$4+\sqrt{15}$ for the Spectre. A substitution step is a change of unit, so by idea~3 it costs $\ln\lambda$ of entropy,
+Eq.~\eqref{ceq:gcb_inflation_entropy}. On a closed surface the hat tilings are one bit per corner of the surface, a
+finite register (Appendix~\ref{mm:register}); its moves are bijections, its dimension is a count of walks, and its
+entropy is the logarithm of that count, Eq.~\eqref{ceq:ghr_levels}.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}p{0.27\linewidth}p{0.31\linewidth}p{0.34\linewidth}@{}}
+\toprule
+In Carcassi's derivation & On the tilings & Checked in \\
+\midrule
+labels; a bijection conserves their number (App.~\ref{mc:counting}) & tilings of a closed surface, one bit per cone
+point; a flip is a bijection (App.~\ref{mm:register}) & Eqs.~\eqref{ceq:ccl_labels}, \eqref{ceq:ghr_register} \\
+the count is an area, $\int dq\wedge dp$ (App.~\ref{mc:classical}) & the area of a tile and of its inflation
+(App.~\ref{mm:tile}, \ref{mm:substitution}) & Eqs.~\eqref{ceq:ccl_area_hamilton}, \eqref{ceq:ghr_tile} \\
+entropy shifts by $\ln J$ (App.~\ref{mc:information}) & an inflation step costs $\ln\lambda$
+(App.~\ref{mm:substitution}) & Eqs.~\eqref{ceq:gci_entropy_law}, \eqref{ceq:gcb_inflation_entropy} \\
+relabelling of fragments by a complex number (App.~\ref{mc:quantum}) & a bit read as a spin-$\tfrac12$; loop values
+(App.~\ref{mm:spins}) & Eqs.~\eqref{ceq:cip_relabelling}, \eqref{ceq:ghr_loop_values} \\
+reversible evolution is unitary; states have equal entropy (App.~\ref{mc:quantum}) & the map from bits to links
+forgets, so it is not an evolution (App.~\ref{mm:gauge}) & Eqs.~\eqref{ceq:qev_schroedinger_hamilton},
+\eqref{ceq:ghr_boundary_bound} \\
+reversible evolution has no arrow of time (App.~\ref{mc:quantum}) & the tiling gives a hand and no arrow
+(App.~\ref{mm:arrow}) & Eq.~\eqref{ceq:ghr_reflections} \\
+\bottomrule
+\end{tabular}
+\caption{The correspondences this book draws. Each row is a pair of statements with the same form. The rows are not
+derivations of one side from the other: a tiling is not a phase space, and the last column checks each statement on
+its own.}\label{mp:table}
+\end{table}
+
+\paragraph{How the book is built.} Sections~\ref{sec:intro} to~\ref{sec:conclusion} and Appendices~\ref{app:speculation}
+to~\ref{app:hr} are generated: every displayed equation there is a registered sympy model, and the number of checks
+printed beside it is the number that passed in the build. Section~\ref{mf:philosophy}, the primer and the background appendices are written by
+hand; where they state something that is checked, they give the equation number in the generated part, marked
+\checked{Eq.}. A statement without such a mark is not checked by this book. Appendix~\ref{me:equations} lists every registered equation in full,
+with its source, a note on what it does not say, and the checks that passed; an equation displayed in the body carries
+the number of its entry there, and the entry gives the number under which the body displays it.
+Appendix~\ref{me:graph} is the graph: the library equations, the quantity each letter denotes, and the joins.

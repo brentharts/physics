@@ -1,0 +1,31 @@
+% Background appendix of the combined book (book/micro_book.tex). Label prefix: mc:
+% A summary of 2017HamiltonianInformation/hamiltonianInformation.tex (Carcassi and Aidala); not the authors' text.
+\section{Hamiltonian mechanics as conservation of information, in brief}\label{mc:information}
+\emph{Background for Sections~\ref{sec:carcassi-info} and~\ref{sec:tilings}. A summary of Carcassi and
+Aidala~\cite{carcassi-information}.}
+
+A probability density over a continuous variable is not a function of the point: under a change of variables it is
+multiplied by the Jacobian, $\rho_x=\rho_yJ$. Its information entropy $-\int\rho\ln\rho$ therefore depends on the
+coordinates, and changes by the average of $\ln J$ \checked{Eq.~\eqref{ceq:gci_entropy_law}}. The entropy is a number
+attached to the distribution only among coordinate systems related by $J=1$.
+
+For one degree of freedom the Jacobian of $(q,p)\mapsto(Q,P)$ is the Poisson bracket $\{Q,P\}$
+\checked{Eq.~\eqref{ceq:gci_jacobian_bracket}}, so the transformations with $J=1$ are the canonical ones, and
+Hamilton's flow is one of them at every instant \checked{Eqs.~\eqref{ceq:gci_liouville},
+\eqref{ceq:gci_canonical_entropy}}. The paper's thesis is the converse reading: a deterministic and reversible
+evolution is one that conserves the information needed to identify a state, and for a single degree of freedom that
+is Hamiltonian mechanics.
+
+With several degrees of freedom the paper asks that each marginal be conserved. In Gaussian cases the mutual
+information between degrees of freedom is unchanged by any change of variables of each part, so what marks the
+canonical maps is that each marginal entropy is unchanged \checked{Eq.~\eqref{ceq:gcm_marginals}}; a canonical
+coupling keeps the total entropy and correlates the parts, so independence of distributions is not what is conserved
+\checked{Eq.~\eqref{ceq:gcm_coupling}}. Symplectic maps preserve the entropy of a Gaussian
+\checked{Eq.~\eqref{ceq:gcm_symplectic_gaussian}}, and the volume form is the product of the area forms
+\checked{Eq.~\eqref{ceq:gcm_volume_form}}. Figure~\ref{fig:carcassi-info} draws the shadow of a ball under a
+symplectic map and under a map of unit determinant, and the entropy balance of the coupling.
+
+On the tilings the same law is used where $J\neq1$: an inflation step multiplies areas by $\lambda$, and the entropy
+of a uniform distribution over a tile grows by $\ln\lambda$ (Appendix~\ref{mm:substitution},
+Eq.~\eqref{ceq:gcb_inflation_entropy}). For a finite register the entropy is the logarithm of a number of states and
+no Jacobian is involved (Appendix~\ref{mm:spins}).

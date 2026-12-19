@@ -1,0 +1,63 @@
+% A generated knowledge base: building on G. Carcassi. Text, equations and counts are generated; the wrapper is hand-editable.
+%
+% This wrapper pulls in three generated fragments from build/:
+%     concise_body.tex            the sections, figures and registered results, built by concise.py and carcassi_paper.py
+%     concise_bibliography.tex    the references cited there
+%     concise_numbers.tex         the counts quoted in the abstract and introduction (macros \nEq, \nChecks, ...)
+% Regenerate them, and build this file, with:
+%     python3 sympy_models/export.py --pdf
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{placeins}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=green!40!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{orcidlink}
+\hypersetup{pdfauthor={Brent Hartshorn (Appendix A with Tristan Romanov)},
+  pdftitle={A Generated Knowledge Base: building on G. Carcassi}}
+\urlstyle{same}
+\makeatletter\def\UrlBreaks{\do\/\do\-\do\.\do\_}\makeatother
+\Urlmuskip=0mu plus 2mu
+\allowdisplaybreaks
+
+\title{A Generated Knowledge Base:\\ Building on G.\ Carcassi\thanks{This paper builds on the work of Gabriele Carcassi,
+  whose papers and notes are collected in the book of this repository. The results it checks are his; the checks, and
+  any error in them, are ours. Appendix~\ref{app:speculation} is by Brent Hartshorn and Tristan Romanov.}}
+\author{Brent Hartshorn \orcidlink{0009-0004-2853-655X}}
+\date{}
+
+\providecommand{\inbook}[1]{}        % pointers into the combined book (book/micro_book.tex); empty here
+\input{build/concise_numbers.tex}   % generated: \nChecks, ...
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+We extend a generated knowledge base of equations, quantities and sources with the work of Gabriele Carcassi, whose
+derivation of classical and quantum mechanics from physical assumptions, and whose notes on information, the Lagrangian,
+boosts, fields and the fluid form of quantum mechanics, are collected in this repository. The base reads each letter of
+an equation as the quantity it denotes, so that equations are joined only on a quantity they share, and sympy does the
+algebra (\nEq{} equations, \nQty{} quantities, \nJoins{} verified joins). \nKbCarcassi{} of Carcassi's equations are added with
+their readings, and \nCarcassiEq{} statements from his notes are checked in sympy (\nCarcassiChecks{} checks). The
+checks confirm the notes' computations: the Hamiltonian flow is divergence free, the Jacobian is the Poisson bracket,
+the entropy of a Gaussian shifts by the logarithm of the Jacobian, the polar form of the Schr\"odinger equation gives a
+continuity equation and the Madelung energy, and the spin-$\tfrac12$ brackets close. The concrete steps of the derivation
+itself are checked in low dimension, from the counting of labels and the Lorentz force to the Schr\"odinger equation,
+which in two complex dimensions is Hamilton's equations. They also find six small slips in
+the notes' algebra, among them a sign convention that explains why the note on boosts could not preserve the
+symplectic form of the extended phase space. One correspondence with the aperiodic tilings is drawn, as a formula and
+not a theorem: an inflation step changes the entropy of a uniform distribution by the logarithm of its area factor.
+Three recent references of the tiny edition (on time and its arrow, on information leaving a black hole, and on what a
+finite detector can access) are added to the graph, two of them tied to library equations.
+The checks test computations, not the propositions of the derivation. Appendix~\ref{app:speculation}, by Hartshorn and
+Romanov, keeps the earlier exploratory material (the golden hat, Yang--Mills scaling and $E_8$) and says where it does
+and does not touch Carcassi's work.
+\end{abstract}
+
+\input{build/concise_body.tex}
+
+\input{build/concise_bibliography.tex}
+\end{document}

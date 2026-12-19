@@ -1,0 +1,25 @@
+% Preamble of the combined book (book/micro_book.tex). Build with: python3 tools/build_book_hartshorn_romanov.py
+% It is the preamble of sympy_models/concise_document.tex, so that the generated body compiles unchanged, plus the
+% macro \inbook, which the generated body uses for pointers that only make sense inside this book.
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{placeins}
+\usepackage{xcolor}
+\usepackage{booktabs,longtable}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=green!40!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{orcidlink}
+\urlstyle{same}
+\makeatletter\def\UrlBreaks{\do\/\do\-\do\.\do\_}\makeatother
+\Urlmuskip=0mu plus 2mu
+\allowdisplaybreaks
+\graphicspath{{../sympy_models/}}
+\newcommand{\inbook}[1]{#1}
+% the full entries of the registered equations list their checks when this is true
+\newif\ifchecks
+\checkstrue
+\setcounter{tocdepth}{2}
+% a boxed pointer from a background appendix to the place where a statement is checked
+\newcommand{\checked}[1]{\textsf{\small[checked: #1]}}

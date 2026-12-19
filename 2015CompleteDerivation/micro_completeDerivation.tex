@@ -1,0 +1,101 @@
+% Background appendix of the combined book (book/micro_book.tex). Label prefix: mc:
+% A summary of 2015CompleteDerivation/completeDerivation.tex (Carcassi, Aidala, Baker and Bieri), written for the
+% combined book. It is not the authors' text: read tiny_completeDerivation.tex or completeDerivation.tex for that.
+\section{Carcassi's derivation in brief}\label{mc:derivation}
+\emph{Background for Section~\ref{sec:carcassi}. A summary, by the authors of this book, of ``From Physical Assumptions
+to Classical and Quantum Hamiltonian and Lagrangian Particle Mechanics'' by Carcassi, Aidala, Baker and
+Bieri~\cite{carcassi-derivation}. The propositions and their justifications are in the original; here each step is
+stated in a sentence or two, with the place where its concrete content is checked.}
+
+The derivation asks how much of mechanics follows from a few physical assumptions. It has four: evolution is
+deterministic and reversible; the system is infinitesimally reducible (classical), or irreducible (quantum); and, for
+the link with trajectories, kinematic equivalence.
+
+\subsection{States, labels and counting}\label{mc:states}\label{mc:counting}
+A state is defined by what an experiment can tell apart. A \emph{label} is a set of states (``position between 4.5
+and 5.5''), and a state variable is a collection of disjoint labels that cover all states. From the requirement that
+states be distinguishable with finitely many outcomes the paper obtains a topology on the state space, and from
+numerical labels a manifold.
+
+\emph{Assumption I, determinism and reversibility:} the present state fixes the future state and the past state. The
+evolution is then a bijection, and a bijection sends labels to labels and independent variables to independent
+variables, so it conserves the number of labels \checked{Eq.~\eqref{ceq:ccl_labels}}. For a continuous variable the
+labels are cells, and their number in a region is finite only relative to a unit. If the wave number $k$ changes
+inversely to $q$, the cell $k\,dq$ does not depend on the coordinate, and with $p=\hbar k$ the count is the area
+$\int dq\wedge dp$ \checked{Eq.~\eqref{ceq:ccl_area_hamilton}}. On the tilings the corresponding count is of tilings
+of a closed surface (Appendix~\ref{mm:register}).
+
+\subsection{Classical mechanics}\label{mc:classical}
+\emph{Assumption II, infinitesimal reducibility:} the state of the whole is given by the states of its parts, down to
+infinitesimal parts (particles). A finite amount of material is then a distribution over the particle states, and the
+density must give the same amount whatever state variables are used. That requirement singles out pairs of conjugate
+variables and a two-form $\omega=\sum dq^i\wedge dp_i$: the state space of a particle is a symplectic manifold, a
+cotangent bundle.
+
+A deterministic and reversible evolution must preserve this structure, so it is a symplectomorphism, and a continuous
+one has a Hamiltonian: preserving the area is the vanishing of a curl, hence a gradient
+\checked{Eq.~\eqref{ceq:ccl_area_hamilton}; the paper's example in non-conjugate coordinates,
+Eq.~\eqref{ceq:ccl_example}}. With several degrees of freedom two things are conserved, the area in each and their
+independence; conserving the volume alone is weaker \checked{Eq.~\eqref{ceq:ccl_two_degrees}}. In linear and Gaussian
+cases this is computed: the volume form is the product of the area forms \checked{Eq.~\eqref{ceq:gcm_volume_form}},
+a map with unit determinant can move entropy from one degree of freedom to another where a canonical one cannot
+\checked{Eq.~\eqref{ceq:gcm_marginals}}, a canonical coupling keeps the total entropy and correlates the parts
+\checked{Eq.~\eqref{ceq:gcm_coupling}} (for counts of points the same contrast is the volume law of independent points against the boundary law of an ordered set, \checked{Eqs.~\eqref{ceq:huc_volume_law}, \eqref{ceq:huc_lattice_bit}}), and the two conservation laws are the paper's reading of Gromov's non-squeezing
+theorem, sampled here in its linear form \checked{Eq.~\eqref{ceq:gcm_non_squeezing}}. The substitution of a
+Each state is labelled by the values its variables had at the start, and these transported variables are conjugate \checked{Eq.~\eqref{ceq:ctt_transported_canonical}}; a distribution carried along with them solves the Liouville equation \checked{Eq.~\eqref{ceq:ctt_liouville}}. A density depends on the units, and a change of unit shifts the entropy by a constant \checked{Eq.~\eqref{ceq:ctt_units}}. The remark that such a system cannot tell time is the statement that no invariant quantity changes: the phase-space volume would be one, and it is constant under Hamiltonian flow but falls as $e^{-\gamma t}$ under a damped one \checked{Eq.~\eqref{ceq:ctt_clock}} (Figure~\ref{fig:carcassi-boost}b). tiling gives a discrete contrast: it conserves a count of tiles and not an area (Appendix~\ref{mm:substitution}).
+
+\subsection{Time, relativity and kinematics}\label{mc:relativity}
+If the labelling depends on time, time must be labelled too. A change of the time variable $\hat t=f(t)$ keeps the equations Hamiltonian only with $\hat H=H/f'$, which depends on time unless $f$ is linear, and the extended two-form is preserved when the energy scales the same way \checked{Eq.~\eqref{ceq:ctt_time_change}}. It adds a degree of freedom $(t,E)$ that labels no new
+states, and the conserved form becomes $dq\wedge dp-dt\wedge dE$, with a minus sign. The evolution along a parameter
+$s$ has an invariant Hamiltonian that vanishes on the states, $\mathcal H=\lambda(H-E)$
+\checked{Eqs.~\eqref{ceq:crl_invariant_equations}, \eqref{ceq:crl_lambda_form}}. For a free particle $\lambda$ is the
+Lorentz factor and $s$ the proper time; the constraint is quadratic in $E$, and its other root gives states in which
+time runs against the parameter, the anti-states \checked{Eq.~\eqref{ceq:crl_free_particle}}.
+
+\emph{Assumption III, kinematic equivalence:} the trajectory in space determines the state. The count of states in
+$(q,p)$ must then agree with a count in position and velocity, which requires a symmetric tensor $g$ on space-time; it
+inherits the minus sign of the temporal degree of freedom, so it is the Minkowski metric, with $c$ the constant that
+converts a range of time into a range of space with the same count. Mass converts a range of velocity into a range of
+momentum, $p_\alpha=mu_\alpha+A_\alpha$, and the Hamiltonian is that of a massive particle in a potential
+\checked{Eq.~\eqref{ceq:crl_extended_hamiltonian}}. The brackets of the kinetic momenta are the field tensor and the
+equations of motion are the Lorentz force \checked{Eq.~\eqref{ceq:crl_kinematic_brackets}}; an anti-state moves as the
+opposite charge, and there is a classical counterpart of the $CPT$ theorem \checked{Eq.~\eqref{ceq:crl_antistates}}.
+Mirror reflection and reversal of a parameter act in the same independent way on the tilings
+(Appendix~\ref{mm:arrow}).
+
+\subsection{A classical uncertainty relation}\label{mc:uncertainty}
+A finite amount of classical material is a distribution, and its entropy is conserved by Hamiltonian evolution. At
+fixed entropy the product of the spreads in $q$ and $p$ has a lower bound, reached by a Gaussian
+\checked{Eq.~\eqref{ceq:ccl_uncertainty}}. The paper uses this to argue that a quantum particle is better pictured as a
+distribution whose fragments are not individually determined than as a point.
+
+\subsection{Quantum mechanics}\label{mc:quantum}
+\emph{Assumption IV, irreducibility:} the state of the whole says nothing about the state of its parts. The parts
+(fragments) still have to be labelled, by two variables per degree of freedom, but only relabellings that the state
+cannot detect are allowed. Such a relabelling is $C=aA+bB$, $D=-bA+aB$: a complex number $c=a+\imath b$, whose squared
+modulus changes the amount of material and whose phase is a correlation between labels
+\checked{Eqs.~\eqref{ceq:cip_relabelling}, \eqref{ceq:cip_interference}}. Hence the state space is a complex vector
+space. Asking what fraction of one state is prepared like another gives projections and an inner product
+\checked{Eq.~\eqref{ceq:qev_projection}}, whose real part is a metric and whose imaginary part is a symplectic form
+\checked{Eqs.~\eqref{ceq:cip_card}, \eqref{ceq:cip_three_structures}}.
+
+A deterministic and reversible evolution preserves the inner product: it is unitary, and a continuous one obeys the
+Schr\"odinger equation, which in finite dimension is Hamilton's equations again
+\checked{Eq.~\eqref{ceq:qev_schroedinger_hamilton}}. All pure states carry the same entropy, so any two are joined by a
+unitary \checked{Eqs.~\eqref{ceq:cip_entropy}, \eqref{ceq:qev_joining_states}}. With time and kinematic equivalence
+the constraint $\mathcal H\psi=0$ is the Klein--Gordon equation \checked{Eq.~\eqref{ceq:qev_invariant_hamiltonian}}.
+
+The conjugate quantity gets its operator from covariance: $-\imath\hbar\,d/dq$ follows the covector rule under a change
+of state variable, and the change from $q$ to $p$ is the Fourier transform
+\checked{Eqs.~\eqref{ceq:qmo_covariance}, \eqref{ceq:qmo_fourier}}. A Gaussian state saturates the Heisenberg bound and
+the entropic bound \checked{Eq.~\eqref{ceq:qmo_gaussian_pair}}, which is the classical bound of
+Section~\ref{mc:uncertainty} with the entropy shared between the two variables. On a circle the momentum is discrete
+and its values in a strip of phase space number the area of the strip in units of $2\pi\hbar$
+\checked{Eq.~\eqref{ceq:qmo_circle}}; Figure~\ref{fig:carcassi-momentum} draws the bound and the count.
+
+The paper is explicit about what this leaves out. Measurement is not a deterministic and reversible evolution, and it
+is described by a separate, non-deterministic process (the projection postulate). And a deterministic and reversible
+evolution cannot define time or its arrow, since nothing in it changes irreversibly. Both remarks have counterparts
+on the tilings: a map that forgets is not an evolution (Appendix~\ref{mm:gauge}), and the search for an arrow there
+is negative (Appendix~\ref{mm:arrow}). How these limits compare with relational accounts of measurement and with
+philosophical accounts of time is the subject of Sections~\ref{mf:relational} and~\ref{mf:time}.

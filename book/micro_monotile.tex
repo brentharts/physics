@@ -1,0 +1,174 @@
+% Background appendix of the combined book (book/micro_book.tex). Label prefix: mm:
+% A short account of the models of Hartshorn and Romanov on the hat and the Spectre, written from the paper
+% "Gauging the Monotile" and the repository github.com/brentharts/spectre-monotile-py, with pointers to the checks.
+\section{The monotile models in brief}\label{mm:monotile}
+\emph{Background for Appendix~\ref{app:hr}. Sources: the paper~\cite{hr-gauging-monotile} and its
+repository~\cite{spectre-monotile-py}. The paper labels each of its results Exact, Numeric, Negative, Definition or
+Argument, and we keep its labels. It does not derive the Einstein equations, and neither does anything here.}
+
+\subsection{One tile}\label{mm:tile}
+A monotile is a single shape whose copies cover the plane, but never periodically. The hat~\cite{smith-hat} needs its
+mirror image as well; the Spectre~\cite{smith-spectre} does not, so its tilings have a handedness. Both belong to one
+family $\mathrm{Tile}(a,b)$: a polygon of fourteen edges whose directions are multiples of $30^\circ$, eight of length
+$a$ and six of length $b$. The Spectre is $\mathrm{Tile}(1,1)$ and the hat $\mathrm{Tile}(1,\sqrt3)$. The area is a
+quadratic form in $a$ and $b$ \checked{Eq.~\eqref{ceq:ghr_tile}}. Figure~\ref{fig:hr-tile}a draws both tiles with the flat vertex.
+
+Two consecutive edges of the polygon point the same way, so one of its fourteen vertices is flat: it is a point on a
+straight side. That vertex can be pushed out or in by a height $h$ without disturbing the others, and the area changes
+by $\pm ah$. In a tiling a tile can only do this together with the neighbour whose flat vertex it meets, one bulging
+where the other dents, so the two areas change by opposite amounts and the pair carries one bit. This is the qubit of
+the models: a \emph{pair} of tiles, with the area as a ledger. For a reader of Carcassi the point is that the
+variable is defined by what can be told apart (two outlines of different area), not by a coordinate
+(Appendix~\ref{mc:states}).
+
+\subsection{Substitution and inflation}\label{mm:substitution}
+A tiling by the hat or the Spectre is produced by a substitution: every tile is replaced by a fixed group of tiles and
+the picture is enlarged. The numbers of tiles of each kind are multiplied by a matrix, and its largest eigenvalue is
+the factor by which areas grow: $\varphi^4$ for the hat, with $\varphi$ the golden ratio (Section~\ref{sec:hat}), and
+$\mu=4+\sqrt{15}$ for the Spectre. Because these are irrational, the ratio of two kinds of tile cannot be the ratio of
+two integers, and a periodic tiling is impossible.
+
+Section~\ref{sec:tilings} reads a substitution step as a change of unit. By the law of
+Appendix~\ref{mc:information} a uniform distribution over a tile gains $\ln\lambda$ of entropy per step
+\checked{Eq.~\eqref{ceq:gcb_inflation_entropy}}. There is a contrast worth seeing. The substitution matrix of the hat
+has determinant $-1$: on the counts of tiles it is invertible over the integers, like a canonical transformation.
+The geometric inflation is not area preserving. So the same step conserves one count and not another, which is the
+distinction between a relabelling and a change of unit in Carcassi's derivation (Appendix~\ref{mc:classical}).
+
+The same factors turn up in a count. The number of pairs in the level-$k$ patch of the Spectre obeys a recurrence
+whose characteristic polynomial has the Spectre quadratic as one factor and the quadratic of $\varphi^3$ as another
+\checked{Eq.~\eqref{ceq:ghr_pair_recurrence}}. The repository records the recurrence as checked on eight levels and its
+proof as open.
+
+\subsection{Flips in the plane are ribbons}\label{mm:ribbons}
+The Spectre tiling is also a cut-and-project set: a tile is present when a point of a four-dimensional lattice falls
+in a window. Moving the window changes the tiling, and one might expect local rearrangements, as in the Penrose
+tilings. The paper finds none (Numeric, and Negative for local flips): every change is a ribbon of tiles that crosses
+the whole region. Its argument that no finite flip exists rests on a bound for the size of a hole that could be
+refilled in two ways; the bound is a recursion in the inflation factor \checked{Eq.~\eqref{ceq:ghr_hole_radius}} (Figure~\ref{fig:hr-bounds}a), and
+the step that such a hole has one filling is a computer search.
+
+\subsection{Closed surfaces: a register}\label{mm:register}
+On a closed surface the situation is finite. A triangulated surface carries a grid of kites, and the hat, being made
+of kites, can tile it. The paper finds, by complete enumeration on eight surfaces, that the tilings of one hand are
+exactly one bit per vertex of the triangulation: the bit says which of two ways a ring of hats sits around that
+vertex. On the icosahedron this gives twelve bits, $2^{12}$ tilings of sixty hats. The number of vertices of a tiling
+is $7|F|$ minus the number of edges whose two bits are both set \checked{Eq.~\eqref{ceq:ghr_register}}.
+
+This is a state space in the first sense of Appendix~\ref{mc:counting}: finitely many states, labelled by independent
+two-valued variables. Flipping a bit is a bijection of the $2^{12}$ tilings, so it conserves the number of labels, as
+in Eq.~\eqref{ceq:ccl_labels}. The vertices of the triangulation are cone points: a vertex of degree $d$ has angle
+$60^\circ d$, so the surface is flat except at them, and the curvature sits at fixed places. The bits do not move it.
+
+\subsection{From bits to spins}\label{mm:spins}
+The paper then reads each bit as a spin-$\tfrac12$ (a Definition) and keeps the states invariant under rotations, the
+singlets. Two things follow by algebra. The vertex count, projected on the singlets, is a constant plus a third of the
+Heisenberg coupling, because a rotation-invariant state cannot tell $S^zS^z$ from a third of
+$\vec S\cdot\vec S$ \checked{Eq.~\eqref{ceq:ghr_register}, on the tetrahedron}. A quantum Hamiltonian thus comes from a
+geometric count and a symmetry. And the coupling is $\tfrac14-\tfrac12e$, with $e$ twice the projector on the singlet
+of two spins; the operators $e$ obey the Temperley--Lieb relations with loop value $2$
+\checked{Eq.~\eqref{ceq:ghr_loop_values}}.
+
+Replacing the loop value $2$ by $d_k=2\cos\frac{\pi}{k+2}$ gives a family of levels. The number of invariant states
+of twelve punctures at level $k$ is $1,32,89,122,131,132$: the number of closed walks of twelve steps on a path of
+$k+1$ nodes \checked{Eq.~\eqref{ceq:ghr_levels}} (Figure~\ref{fig:hr-tile}b), and $d_k$ is the largest eigenvalue of that path. At level~2 there
+are $32=2^5$ states and the model is one of free Majorana modes, one per cone point. The logarithm of the dimension is
+the largest entropy the register can hold. Compare Appendix~\ref{mc:quantum}: there a relabelling of fragments is a
+complex number, whose modulus changes the amount of material and whose phase is a correlation; here the loop value
+plays the part of the amount, and at level~3 it is the golden ratio.
+
+\subsection{A Gauss law, and what a boundary can hold}\label{mm:gauge}
+Left alone, the pair qubits and the bits of the register do not become entangled. The paper adds a constraint at each
+cone point, a Gauss law, tying the bit there to the pair qubits on the edges that meet it. Multiplying the
+constraints over a region cancels every interior edge, so the only free bits of the region are on the edges that
+cross its boundary, with one fixed by the charge inside: $2^{|\partial R|-1}$ configurations, and an entropy of at
+most $(|\partial R|-1)\ln2$ \checked{Eq.~\eqref{ceq:ghr_boundary_bound}} (Figure~\ref{fig:hr-bounds}b). The count is exact; that ground states respect
+it is Numeric in the paper. Section~\ref{sec:related} sets this beside the semiclassical count of the states of a
+region, $A/4\ell_P^2$ \checked{Eq.~\eqref{ceq:gcr_state_count}}; the two agree if a cut edge has area $4\ln2$ Planck
+areas, which is a comparison of two formulas and not a derivation of either. The proposal that the area law has such
+an origin~\cite{hartshorn-bit-threads} is a hypothesis.
+
+Passing from the bits to the links is a map of operators, and on a closed surface it forgets: every operator that
+reads a single bit is sent to zero. The repository compares it with the non-invertible cellular automata of
+Seifnashri and Shao~\cite{seifnashri-shao}. This is where the derivation of Appendix~\ref{mc:quantum} gives a clean
+reading: a deterministic and reversible evolution preserves the inner product and is unitary
+\checked{Eq.~\eqref{ceq:qev_schroedinger_hamilton}}, so a map that forgets is not an evolution in that sense. The
+repository says the same: the map relates two descriptions of one model and is not a time evolution. What it means for a
+bit to be readable only relative to a marked place is taken up in Section~\ref{mf:discernibility}.
+
+\subsection{A hand, and no arrow}\label{mm:arrow}
+The Spectre tiling has a handedness; the quantised model has another, the sign of a flux. Mirror reflection reverses
+both, and complex conjugation reverses the flux only, so the two are independent, and no term couples them in a
+description that is symmetric under conjugation \checked{Eq.~\eqref{ceq:ghr_reflections}}. Read as time reversal,
+conjugation says the tiling supplies a hand and not an arrow. The paper's search for an arrow of time in the model is
+Negative: the order in which a substitution emits its tiles is a record that can be read one way only, but no
+dynamics of the model distinguishes the two directions. This agrees with the derivation, in which deterministic and
+reversible evolution cannot supply an arrow and time has to come from some other process
+(Appendix~\ref{mc:quantum}); Section~\ref{mf:time} sets both beside philosophical accounts of time.
+
+\subsection{Five connections to study}\label{mm:connections}
+Five short computations tie the tile to other parts of this book. Each is drawn in the generated paper
+(Section~\ref{sec:sp-figures}) from exact arithmetic, and each is best done by hand once.
+
+\emph{The bit as an area.} The flat vertex of the tile lies between two collinear edges of length $a$. Pushing it by $h$
+perpendicular to the chord adds a triangle of base $2a$ and height $h$, area $ah$; pushing it in removes the same. The two
+values of the bit differ by $2ah$ in area and the outlines coincide at $h=0$, where the bit cannot be read
+(Figure~\ref{fig:sp-bit}). Compare the count of states of one bit, $\ln2$ of entropy, with Appendix~\ref{mc:information}.
+
+\emph{A whole number from local angles.} Walk once round the outline and add up the turns at the fourteen vertices. Each turn
+is a multiple of $30^\circ$, one is zero, and the sum is always one full turn, for the Spectre, the Hat and every tile
+between (Figure~\ref{fig:sp-turning}). A local, continuously varying quantity adds up to an integer that cannot change
+under deformation: the same pattern as the invariant of the Hopf insulator in the paper.
+
+\emph{Where $4+\sqrt{15}$ comes from.} It is the smallest solution of $x^2-15y^2=1$, so its powers are the units of
+$\mathbb Z[\sqrt{15}]$ and the convergents $x_n/y_n$ approach $\sqrt{15}$ at the rate $\mu^{-2}$ per step. The same number is the
+multiplier of the closed orbit of $3+\sqrt{15}$ under the Mixmaster map, and the outline dimension of the Spectre,
+$1.3993$, is a ratio of the logarithms of two such multipliers (Figure~\ref{fig:sp-bkl}). This is true of every periodic
+continued fraction and is not a property of the tiling; do not read a cosmology into it.
+
+\emph{Shells of a lattice.} Counting the vectors of squared norm $2,4,6,8$ in the $E_8$ lattice gives $240,2160,6720,17520
+=240\,\sigma_3(n)$, and the $240$ roots split both as $112+128$ and as $72+6+162$ under $E_6\times A_2$
+(Figure~\ref{fig:sp-e8}). These are the counts behind the $E_8$ nodes of the knowledge base, and nothing in the tiling
+is claimed to produce them.
+
+\emph{An Euler characteristic of a quotient.} The rotation by $60^\circ$ of the hexagonal torus has fixed points with
+stabilisers $6,2,3$, and $2-\frac12-\frac23-\frac56=0$ is $\chi(T^2)/6$, the Euler characteristic of the sphere with three
+cone points (Figure~\ref{fig:sp-orbifold}). The counting is Riemann--Hurwitz, as for the covers of surfaces in the knowledge base.
+
+\subsection{Counting in windows: volume and boundary}\label{mm:windows}
+Carcassi's derivation counts states, and for independent parts the counts multiply and the entropies add
+(Appendix~\ref{mc:information}). A tiling invites the same question about fluctuations: move a window over a set of points
+and ask how much the number inside varies. For points thrown independently the variance equals the mean and grows with the
+volume \checked{Eq.~\eqref{ceq:huc_volume_law}}. For the integers a window holds $n$ or $n+1$ points, the variance is
+$f(1-f)\le\frac14$ at any length, and the entropy of the count is at most $\ln2$: one bit, living at the two ends of the
+window \checked{Eq.~\eqref{ceq:huc_lattice_bit}}. The Fibonacci chain, which is aperiodic and a projection of a lattice as
+the tilings are, keeps the bound numerically \checked{Eq.~\eqref{ceq:huc_fibonacci}}, and in the plane the variance
+of the square lattice in a disc grows like the perimeter \checked{Eq.~\eqref{ceq:huc_disc}} (Figure~\ref{fig:ct-variance}).
+A set with this property is called hyperuniform. It is the counting form of the bound of Section~\ref{mm:gauge}, where the
+entropy of a region is limited by its cut edges.
+
+The bounded term belongs to the sharp edge of the window. With a Gaussian window the variance on the lattice is
+exponentially small \checked{Eq.~\eqref{ceq:huc_smooth_window}} (Figure~\ref{fig:ct-window}). This is the useful way to
+think about diffraction from a tile with corners: a sharp edge has no bound on its spread in wavenumber, and the Gaussian,
+which has the least product of spreads (Appendix~\ref{mc:quantum}), is the window that hides the edge.
+
+\emph{The Chair44.} The eight child poses of Tsiokos's chair generate its hierarchy, and four depths can be enumerated. The
+patch fills the scaled chair; its boundary has $24\cdot4^n$ faces and its chairs touch in $\frac{29}{8}8^n-3\cdot4^n-1$ pairs,
+the two formulae the knowledge base had only quoted \checked{Eq.~\eqref{ceq:c44_patch}}. A horizontal slice is a tiling of
+the plane by squares and L-trominoes, and the projection has two heights \checked{Eq.~\eqref{ceq:c44_slices}}. The missing
+corners of the chairs point in eight directions, and their sum over the patch is $2^n(1,1,1)$: it grows like a length, where
+independent directions would give $8^{n/2}$, so the orientation field is hyperuniform
+\checked{Eq.~\eqref{ceq:c44_orientation}} (Figure~\ref{fig:ct-chair}).
+
+\emph{The flow from the Spectre to the Hat.} The repository deforms the tile with one parameter $\tau$, lengthening one family
+of edges from $1$ to $\sqrt3$ and closing the 14th vertex. The bit at that vertex is an area, $A\pm ah$, and $h$ falls to
+zero at the Hat, where the two outlines are one polygon \checked{Eq.~\eqref{ceq:fsh_flow}} (Figure~\ref{fig:ct-flow}). Two
+states become one, so the flow is not reversible at its end and is not an evolution in the sense of
+Appendix~\ref{mc:classical}; the repository says as much when it calls its arrow imposed. For a wide opening the inward value
+is not even a polygon near the Spectre end \checked{Eq.~\eqref{ceq:fsh_valid}}.
+
+\subsection{What is not claimed}\label{mm:limits}
+The models have a substrate, a matter sector and a quantisation of a finite set of geometries. The curvature is fixed,
+the couplings other than one are chosen, the boundary bounds are proved for small systems or under a gap assumption,
+and nothing is derived about gravity. The checks of this book cover the arithmetic and algebra quoted above. They do
+not cover the enumerations, the numerical results or the arguments of the paper.
